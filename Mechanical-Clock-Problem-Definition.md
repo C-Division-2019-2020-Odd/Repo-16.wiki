@@ -7,14 +7,14 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 |Questions|Answers|O/C/F|
 |--|--|--|
 |1.What should be the size of the clock?|2ft*2ft*2ft|C|
-|What is your budget?|Rs3000|C|
-|Do you need semiautomatic?|Yes|C|
-|What should be the shape of clock?|Cuboidal|O|
-|What should be the weight of the clock?|800grams|O|
-|What should be the energy source?|Electricity|O|
-|Clock must be wall mounted or portable?|Portable|O|
-|Whether you need  12hr and 24hr format?|!2hr format|O|
-|Whether it should show the time accurately?|Yes|O|
-|Do you need alarm in it?|Yes|F|
-|Do you want Analog or Digital|Digital|O|
-|How it should show the time?|Hours, Minutes and Seconds|F|
+|2.What is your budget?|Rs3000|C|
+|3.Do you need semiautomatic?|Yes|C|
+|4.What should be the shape of clock?|Cuboidal|O|
+|5.What should be the weight of the clock?|800grams|O|
+|6.What should be the energy source?|Electricity|O|
+|7.Clock must be wall mounted or portable?|Portable|O|
+|8.Whether you need  12hr and 24hr format?|!2hr format|O|
+|9.Whether it should show the time accurately?|Yes|O|
+|10.Do you need alarm in it?|Yes|F|
+|11.Do you want Analog or Digital|Digital|O|
+|12.How it should show the time?|Hours, Minutes and Seconds|F|
