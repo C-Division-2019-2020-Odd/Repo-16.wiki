@@ -4,3 +4,12 @@
 ### Need statement 
 An old watch manufacturer wants to install a unique clock in the lounge area to its manufacturing unit. The company is known for its history and quality, they prefer to showcase a functioning mechanical clock. We are supposed to build a reliable mechanical clock for the company using recent technology.
  	
+|Questions|Answers|O/C/F|
+|--|--|--|
+|1.What should be the size of the clock?|2ft*2ft*2ft|C|
+|What is your budget?|Rs3000|C|
+|Do you need semiautomatic?|Yes|C|
+|What should be the shape of clock?|Cuboidal|O|
+|What should be the weight of the clock?|800grams|O|
+|What should be the energy source?|Electricity|O|
+|Clock must be wall mounted or portable?|
