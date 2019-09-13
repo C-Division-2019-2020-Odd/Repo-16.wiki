@@ -22,3 +22,8 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 |14.Do you need beep sound for the clock|Yes|F|
 |15.How should the clock look?|Aesthetic|O|
 |16.Do you need the display of date?|Yes|F|
+
+## Objectives
+1.It should run on electricity.
+2.The clock must be portable.
+3.
