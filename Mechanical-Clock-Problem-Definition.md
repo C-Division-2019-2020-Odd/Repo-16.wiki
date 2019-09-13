@@ -21,3 +21,4 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 |13.What type of materials to be used?|Light weight and eco-friendly|C|
 |14.Do you need beep sound for the clock|Yes|F|
 |15.How should the clock look?|Aesthetic|O|
+|16.Do you need the display of date?|Yes|F|
