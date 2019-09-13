@@ -18,3 +18,6 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 |10.Do you need alarm in it?|Yes|F|
 |11.Do you want Analog or Digital|Digital|O|
 |12.How it should show the time?|Hours, Minutes and Seconds|F|
+|13.What type of materials to be used?|Light weight and eco-friendly|C|
+|14.Do you need beep sound for the clock|Yes|F|
+|15.How should the clock look?|Aesthetic|O|
