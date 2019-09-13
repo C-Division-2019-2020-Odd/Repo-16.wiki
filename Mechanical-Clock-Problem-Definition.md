@@ -24,6 +24,6 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 |16.Do you need the display of date?|Yes|F|
 
 ## Objectives
-1.It should run on electricity.
+1.It should run on electricity.   
 2.The clock must be portable.
 3.
