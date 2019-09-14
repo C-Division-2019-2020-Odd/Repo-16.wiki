@@ -53,3 +53,15 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 4.It should show time in 12hr format.  
 5.It must be Semiautomatic.  
 
+### Problem definition version 1.2
+  
+### Functions
+1.  
+2.  
+3.  
+4. 
+ 
+### Problem definition version 1.3 
+   
+## Final problem definition  
+  
