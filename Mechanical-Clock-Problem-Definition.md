@@ -6,7 +6,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 	
 |Questions|Answers|O/C/F|
 |--|--|--|
-|1.What should be the size of the clock?|2ft*2ft*2ft|C|
+|1.What should be the size of the clock?|2ft*2ft*3ft|C|
 |2.What is your budget?|Rs3000|C|
 |3.Do you need semiautomatic?|Yes|C|
 |4.What should be the shape of clock?|Cuboidal|O|
