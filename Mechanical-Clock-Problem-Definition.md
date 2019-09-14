@@ -33,10 +33,10 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 
 |Goals|Powersource|Portability|Weight|Aestheticity|Score|
 |--|--|--|--|--|--|
-|Power source|***|0|1|1|2|
-|Portability|1|***|1|0|1|
-|Weight|0|1|***|1|2|
-|Aestheticity|0|0|1|***|1|
+|Power source|***|1|1|1|3|
+|Portability|0|***|1|1|2|
+|Weight|0|0|***|1|1|
+|Aestheticity|0|0|0|***|0|
 
 ### Objectives in priority-wise
 1.
