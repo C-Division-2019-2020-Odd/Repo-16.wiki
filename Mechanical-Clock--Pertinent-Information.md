@@ -13,3 +13,7 @@ Mechanical clock tell time using gears. They have two important parts: a mainspr
  
 ![Mechanical clock 2](https://www.bestfunforall.com/wallpaperbetter1/imgs/Clock%20Gear%20Cog%20HD%20wallpaper%20%202.jpg)     
              Fig 2   
+
+## Components of Mechanical Clock    
+### 1.Mainspring     
+A mainspring is a spiral torsion spring of metal ribbon-commonly spring steel -used as a power source in mechanical watches, some clocks, and other clockwork mechanisms. Winding the timepiece, by turning a knob or key, stores energy in the mainspring by twisting the spiral tighter. The force of the mainspring then turns the clock’s wheels as it unwinds, until the next winding is needed.     
