@@ -29,7 +29,8 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 3.The weight of clock must be 800grams. 
 4.The clock should be aesthetic.   
 
-### Pair-wise Comparison Chart
+### Pair-wise Comparison Chart  
+
 |Goals|Powersource|Portability|Weight|Aestheticity|
-|--|--|--|--|--|--|
+|--|--|--|--|--|
 |Power source|abdh|gdgsh|yg|sgsg|
