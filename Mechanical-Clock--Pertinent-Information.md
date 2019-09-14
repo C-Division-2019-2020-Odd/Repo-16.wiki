@@ -8,4 +8,4 @@ Clocks have different ways of displaying the time. Analog clocks indicate time w
 ![Mechanical clock](https://i.pinimg.com/originals/63/7f/8c/637f8c94edfb5321f05820f83cbad256.jpg)    
     Fig 1     
 
-
+## Working of Mechanical Clock 
