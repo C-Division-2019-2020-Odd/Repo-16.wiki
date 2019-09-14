@@ -31,18 +31,18 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 
 ### Pair-wise Comparison Chart  
 
-|Goals|Powersource|Portability|Weight|Aestheticity|Score|
+|Goals|Power source|Portability|Weight|Aesthetic|Score|
 |--|--|--|--|--|--|
 |Power source|***|1|1|1|3|
 |Portability|0|***|1|1|2|
 |Weight|0|0|***|1|1|
-|Aestheticity|0|0|0|***|0|
+|Aesthetic|0|0|0|***|0|
 
 ### Objectives in priority-wise
-1.
-2.
-3.
-4.
+1.Power source   
+2.Portability   
+3.Weight   
+4.Aesthetic   
 
 ### Problem definition version 1.1
 
