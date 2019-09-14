@@ -37,3 +37,10 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 |Portability| | | | | |
 |Weight| | | | | |
 |Aestheticity| | | | | |
+
+### Objectives in priority-wise
+1.
+2.
+3.
+4.
+
