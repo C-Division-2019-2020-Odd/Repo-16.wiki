@@ -1,4 +1,4 @@
-### # PROBLEM  DEFINITION
+# PROBLEM  DEFINITION
 ## MECHANICAL CLOCK 
 ### Case Study
 ### Need statement 
