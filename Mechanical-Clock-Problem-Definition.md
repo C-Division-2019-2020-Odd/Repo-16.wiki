@@ -56,10 +56,10 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 ### Problem definition version 1.2
   
 ### Functions
-1.  
-2.  
-3.  
-4. 
+1.It should have alarm in it.    
+2.It should time in hours, minutes and seconds.    
+3.It should have beep sound in it.     
+4.It should display the date.   
  
 ### Problem definition version 1.3 
    
