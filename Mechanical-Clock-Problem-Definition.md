@@ -47,3 +47,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 ### Problem definition version 1.1
 
 ### Constraints
+1.Size should be 2ft*2ft*2ft.
+2.Price must be less than Rs3000. 
+3.
+4.
