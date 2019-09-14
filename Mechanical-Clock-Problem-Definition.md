@@ -30,5 +30,6 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 4.The clock should be aesthetic.   
 
 ### Pair-wise Comparison Chart
-|Goals|Powersource|Portability|Weight|Aestheticity|   
+|Goals|Powersource|Portability|Weight|Aestheticity|
 |--|--|--|--|--|--|
+
