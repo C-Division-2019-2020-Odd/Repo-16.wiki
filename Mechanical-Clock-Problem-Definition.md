@@ -13,7 +13,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 |5.What should be the weight of the clock?|800grams|O|
 |6.What should be the energy source?|Electricity|O|
 |7.Clock must be wall mounted or portable?|Portable|O|
-|8.Whether you need  12hr and 24hr format?|!2hr format|O|
+|8.Whether you need  12hr and 24hr format?|12hr format|C|
 |9.Whether it should show the time accurately?|Yes|O|
 |10.Do you need alarm in it?|Yes|F|
 |11.Do you want Analog or Digital|Digital|O|
@@ -47,7 +47,9 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 ### Problem definition version 1.1
 
 ### Constraints
-1.Size should be 2ft*2ft*2ft.
-2.Price must be less than Rs3000. 
-3.
-4.
+1.Size should be 2ft*2ft*2ft.  
+2.Price must be less than Rs3000.   
+3.Components used must be light weight and eco friendly.   
+4.It should show time in 12hr format.  
+5.It must be Semiautomatic.  
+
