@@ -31,4 +31,4 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 
 ### Pair-wise Comparison Chart
 |Goals|Power source|Portability|Weight|Aestheticity|
-|--|--|--|--|--|--|--|
+|--|--|--|--|--|--|
