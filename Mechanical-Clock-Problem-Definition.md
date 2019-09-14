@@ -26,4 +26,6 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 ## Objectives
 1.It should run on electricity.   
 2.The clock must be portable.    
-3.The weight of clock must be 800grams.   
+3.The weight of clock must be 800grams. 
+4.The clock should be aesthetic.   
+
