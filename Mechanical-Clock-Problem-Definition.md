@@ -1,4 +1,4 @@
-# PROBLEM  DEFINITION
+### # PROBLEM  DEFINITION
 ## MECHANICAL CLOCK 
 ### Case Study
 ### Need statement 
@@ -44,3 +44,6 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 3.
 4.
 
+### Problem definition version 1.1
+
+### Constraints
