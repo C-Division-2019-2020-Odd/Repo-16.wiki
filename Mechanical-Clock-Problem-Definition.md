@@ -44,7 +44,8 @@ An old watch manufacturer wants to install a unique clock in the lounge area to 
 3.Weight   
 4.Aesthetic   
 
-### Problem definition version 1.1
+### Problem definition version 1.1     
+Design a mechanical clock using recent technology. It should run on electricity and the clock must be portable. The clock should be light weight and it should not be more than 800 grams. The clock should be aesthetic.
 
 ### Constraints
 1.Size should be 2ft*2ft*3ft.  
