@@ -52,6 +52,4 @@ Clocks that used recording of human voice or computer generated voice to tell ti
 People with imperfect vision or blindness can also use clocks that are producing physical representation of the numbers on their surface, either as standard numbers or in blind text code.     
 
 ## Reference    
-https://www.ticktockclocks.co.uk/media/extendware/ewimageopt/media/template/89/b/digital-alarm-clocks.jpg    https://www.ticktockclocks.co.uk/media/extendware/ewimageopt/media/template/89/b/digital-alarm-clocks.jpg        https://www.ticktockclocks.co.uk/media/extendware/ewimageopt/media/template/89/b/digital-alarm-clocks.jpg
-https://www.ticktockclocks.co.uk/media/extendware/ewimageopt/media/template/89/b/digital-alarm-clocks.jpg
-
+https://www.ticktockclocks.co.uk/media/extendware/ewimageopt/media/template/89/b/digital-alarm-clocks.jpg  
