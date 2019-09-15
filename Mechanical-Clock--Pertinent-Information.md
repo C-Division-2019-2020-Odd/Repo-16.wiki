@@ -19,4 +19,16 @@ Mechanical clock tell time using gears. They have two important parts: a mainspr
 A mainspring is a spiral torsion spring of metal ribbon-commonly spring steel -used as a power source in mechanical watches, some clocks, and other clockwork mechanisms. Winding the timepiece, by turning a knob or key, stores energy in the mainspring by twisting the spiral tighter. The force of the mainspring then turns the clock’s wheels as it unwinds, until the next winding is needed.    
  
 ![Mainspring](http://horologyzone.com/watch/watch-school/lesson3-image/clock_15.jpg)    
-Fig 3
+Fig 3  
+### 2.Gear train    
+A gear train, called the wheel train, which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes and hours. A separate part of the gear train , called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.   
+
+### 3.Balance wheel  
+A balance wheel which oscillates back and forth. Each swing of the balance wheel takes precisely the same amount of time. This is the timekeeping element in the clock.   
+
+
+### 4.Escapement   
+An escapement mechanism, which has the dual function of keeping the balance wheel vibrating by giving it a push with each swing, and allowing the watch’s gears to advance or escape by a set amount with each swing. The periodic stopping of the gear train by the escapement makes the ticking sound of the mechanical clock.   
+
+### 5.Clock face  
+An indicating dial, usually a traditional clock face with rotating hands, to display the time in human-readable form.
