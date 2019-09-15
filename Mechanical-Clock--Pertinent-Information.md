@@ -55,3 +55,4 @@ People with imperfect vision or blindness can also use clocks that are producing
 https://www.ticktockclocks.co.uk/media/extendware/ewimageopt/media/template/89/b/digital-alarm-clocks.jpg  
 https://en.wikipedia.org/wiki/Clock   
 https://en.wikipedia.org/wiki/Mechanical_watch    
+https://en.wikipedia.org/wiki/Mainspring
