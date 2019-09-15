@@ -11,6 +11,7 @@
 ### 6.Rotation of gears
 ### 7.Speaker
 ### 8.Beep sound    
+### 9.Analog display
 
 ## Function Tree  
 
