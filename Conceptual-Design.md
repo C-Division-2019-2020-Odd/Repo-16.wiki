@@ -24,4 +24,10 @@
 | |6.LED display|
 |7.Set Alarm| |
 | |8.Performs Alarm|
-| |9.Beep sound Indication|
+| |9.Beep sound Indication|    
+
+
+## Glass Box    
+
+## Morphological Chart   
+
