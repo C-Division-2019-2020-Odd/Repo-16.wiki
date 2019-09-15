@@ -33,4 +33,12 @@ An escapement mechanism, which has the dual function of keeping the balance whee
 ![escapement](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Anchor_escapement_animation_217x328px.gif/200px-Anchor_escapement_animation_217x328px.gif)
 ### 5.Clock face  
 An indicating dial, usually a traditional clock face with rotating hands, to display the time in human-readable form.  
-  ![clock face](http://www.calicocraftparts.co.uk/user/products/large/mdf-steampunk-mechanical-clock-02.jpg)
+  ![clock face](http://www.calicocraftparts.co.uk/user/products/large/mdf-steampunk-mechanical-clock-02.jpg)  
+  ## Existing Solutions  
+### Analog Clocks   
+Analog clocks are most often using famous clock face - moving hands of hour and minute handles over the arrangement of fixed numbered dials that are placed in a circle that signifies 12 hours of one day. Shorter hour hand can make exactly 2 revolutions in one day, and longer minute hand makes one revolution every hour. Sometimes (but not always) the long but very thin seconds hand makes one revolution per minute. Through our history, clocks briefly used different configurations-10 hour clock during French Revolution and 18th century Italian 6 hour clock. Both designs were abandoned in favour of standardized 24 hour analog dial.    
+
+### Digital Clocks  
+Rise of the digital era enabled us to gain access to very precise and reliable electronic clocks that display time with numeric displays. The two most common display formats are 24-hour notation and in 12 hour notation where clock must also show AM/PM indicator. With each passing year, digital clocks gain ground over slowly disappearing analogue clocks. Displays surface of this clock does not need to be inside of small LCD, LED or VFD screens, but they can also be projected on either very large public surfaces or indoors for persons with imperfects vision.  
+
+
