@@ -54,7 +54,8 @@ Design a mechanical clock using recent technology. It should run on electricity 
 4.It should show time in 12hr format.  
 5.It must be Semiautomatic.  
 
-### Problem definition version 1.2
+### Problem definition version 1.2   
+Design a mechanical clock using recent technology.The dimension of clock must be 2ft 2ft 2ft. The price of the clock should not exceed Rs3000. The components used in the clock must be light weight and eco friendly. It should show time in 12hr format and it must be semiautomatic.
   
 ### Functions
 1.It should have alarm in it.    
@@ -62,7 +63,8 @@ Design a mechanical clock using recent technology. It should run on electricity 
 3.It should have beep sound in it.     
 4.It should display the date.   
  
-### Problem definition version 1.3 
+### Problem definition version 1.3     
+Design a mechanical clock using recent technology.The clock should perform many functions. The clock should have alarm in it and it should show time in hours, minutes and seconds. The clock should have beep sound and it should display the date.
    
 ## Final problem definition  
   
