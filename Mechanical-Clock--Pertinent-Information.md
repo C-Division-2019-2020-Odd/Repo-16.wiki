@@ -21,14 +21,16 @@ A mainspring is a spiral torsion spring of metal ribbon-commonly spring steel -u
 ![Mainspring](http://horologyzone.com/watch/watch-school/lesson3-image/clock_15.jpg)    
 Fig 3  
 ### 2.Gear train    
-A gear train, called the wheel train, which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes and hours. A separate part of the gear train , called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.   
-
+A gear train, called the wheel train, which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes and hours. A separate part of the gear train , called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.     
+![Gear train](https://i.ytimg.com/vi/dao0mbAbNLE/maxresdefault.jpg)
 ### 3.Balance wheel  
-A balance wheel which oscillates back and forth. Each swing of the balance wheel takes precisely the same amount of time. This is the timekeeping element in the clock.   
-
+A balance wheel which oscillates back and forth. Each swing of the balance wheel takes precisely the same amount of time. This is the timekeeping element in the clock.    
+ 
+![balance wheel](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Pocket_Watch_Balance_Wheel.jpg/220px-Pocket_Watch_Balance_Wheel.jpg)
 
 ### 4.Escapement   
-An escapement mechanism, which has the dual function of keeping the balance wheel vibrating by giving it a push with each swing, and allowing the watch’s gears to advance or escape by a set amount with each swing. The periodic stopping of the gear train by the escapement makes the ticking sound of the mechanical clock.   
-
+An escapement mechanism, which has the dual function of keeping the balance wheel vibrating by giving it a push with each swing, and allowing the watch’s gears to advance or escape by a set amount with each swing. The periodic stopping of the gear train by the escapement makes the ticking sound of the mechanical clock.     
+![escapement](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Anchor_escapement_animation_217x328px.gif/200px-Anchor_escapement_animation_217x328px.gif)
 ### 5.Clock face  
-An indicating dial, usually a traditional clock face with rotating hands, to display the time in human-readable form.
+An indicating dial, usually a traditional clock face with rotating hands, to display the time in human-readable form.  
+  ![clock face](http://www.calicocraftparts.co.uk/user/products/large/mdf-steampunk-mechanical-clock-02.jpg)
