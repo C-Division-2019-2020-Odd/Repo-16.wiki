@@ -5,13 +5,16 @@
 ## Functional Decomposition
 ### 1.Set time  
 ### 2.Display of time
-### 3.LED Display
-### 4.Alarm
-### 5.Display of date
-### 6.Rotation of gears
-### 7.Speaker
-### 8.Beep sound    
-### 9.Analog display
+### 3.Indicate completion of hour
+### 4.LED Display
+### 5.Alarm
+### 6.Display of date
+### 7.Rotation of gears
+### 8.Speaker
+### 9.Beep sound    
+### 10.Analog display
+### 11.Pendulum sound
+### 12.Wall mounted clock
 
 ## Function Tree  
 
