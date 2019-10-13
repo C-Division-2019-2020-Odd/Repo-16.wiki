@@ -1,6 +1,6 @@
 # Conceptual Design   
 ## Black Box   
-  
+![](https://github.com/C-Division-2019-2020-Odd/Repo-16/blob/master/BLACK%20BOX%20COMPLETE.jpg?raw=true)  
 
 ## Functional Decomposition
 ### 1.Set time  
