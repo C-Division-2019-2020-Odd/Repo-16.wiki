@@ -1,4 +1,15 @@
 # BILL OF MATERIALS
 
-|serial.no|sprint.no|date|time|name of consumable|specification and |
-                                                    quantity
+|SL.No|Sprint.No|Date|Time|Name of consumable|Specification and Quantity |
+ |--|--|--|--|--|--|
+|1|1|18/11/19|5.0pm|Foam sheet |4mm   30*30|
+|2|1|18/11/19|5 pm|L Clamps|1 inch(12)|
+|3|1|18/11/19|5 pm|Nuts |20mm (20)|
+|4|1|19/11/19|12 pm|Bolt|20mm (20)|                                        
+|5|1|19/11/19|12 pm|Foam sheet |10mm 25*20|
+|6|2|26/11/19|11 am|Nylon rod|14mm 20cm|
+|7|2|26/11/19|11 am|Foam sheet|4mm 15*15|
+|8|2|26/11/19|11 am|Nuts M4|20mm (4)|
+|9|2|26/11/19|11 am|Bolts M4|15mm (4)|
+|10|3|27/11/19|3.40 pm|Foam sheet |4mm 25 *30|
+|11|3|27/11/19|3.40 pm|L Clamps|1 inch (5)|
